@@ -1,3 +1,107 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>おでかけ記録帳 | DDKK Lab</title><meta name="description" content="ふたりや家族が訪れた場所を、写真と感想で残せるiPhone用アルバム。地図とカレンダーから思い出を振り返れます。"><link rel="stylesheet" href="site.css"></head><body>
-<header><a href="/">DDKK Lab</a><a href="/contact/">お問い合わせ</a></header>
-<main><h1 class="sr">おでかけ記録帳</h1><img class="hero" src="assets/header.jpg" width="1680" height="760" alt="おでかけ記録帳。一緒に行った場所を、写真と地図で振り返る。"><p class="intro">ふたりで見つけた喫茶店も、家族で歩いた桜並木も。写真にひとことを添えると、いつでもあの日に戻れます。</p><section class="guide"><div><h2>好きな一枚を、アルバムの表紙に</h2><p>パートナーや家族の名前と表紙写真を選びます。アルバムを開くたびに、表紙のそばに並ぶ記録写真が入れ替わります。</p><h2>行った場所を記録する</h2><p>アルバムで「おでかけを記録する」をタップ。訪問先を入力して、写真や感想を好きなだけ振り返れます。</p><h2>地図とカレンダーで振り返る</h2><p>位置を登録したお店や公園は思い出マップにピンで表示されます。写真カレンダーの日付をタップすると、その日の記録を開けます。</p><h2>広告を非表示にする</h2><p>無料版にはバナー広告があります。プロフィールメニューから「プレミアム」を選ぶと、日本では300円の買い切りで広告を非表示にできます。同じApple Accountで再インストールしたときは「購入を復元」を選んでください。</p></div><img src="assets/calendar.jpg" width="1206" height="2622" loading="lazy" alt="写真カレンダーの操作例。選んだ月に訪れた日の写真が並びます。"></section></main><footer><a href="privacy/">プライバシーポリシー</a><a href="/contact/">サポート</a></footer></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>おでかけ記録帳の使い方とサポート | DDKK Lab</title>
+  <meta name="description" content="iPhone・iPadで写真と地図から思い出を振り返る「おでかけ記録帳」。アルバムの共有、機種変更、iCloud同期、削除した記録の復元、広告非表示の購入についてご案内します。">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    main {max-width:54rem}
+    nav {display:flex;gap:.1rem 1.3rem;flex-wrap:wrap;margin:1.4rem 0;padding:.6rem 0;border-block:1px solid var(--line)}
+    nav a {display:flex;align-items:center;min-height:2.75rem;font-weight:650}
+    h2 {color:var(--pine);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(1.32rem,3vw,1.62rem)}
+    h3 {font-size:1.05rem;margin:1.5rem 0 .4rem}
+    section {scroll-margin-top:1.5rem}
+    ol {padding-inline-start:1.5rem}
+    li {margin:.3rem 0}
+    .note {background:#e7f0e9;border-radius:.7rem;padding:1rem 1.25rem}
+    .small {font-size:.93rem;color:var(--muted)}
+    p,li {line-break:strict;overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="https://ddkklab.github.io/">DDKK Lab</a>
+    <a href="#contact">お問い合わせ</a>
+  </header>
+  <main>
+    <h1 class="sr">おでかけ記録帳の使い方とサポート</h1>
+    <img class="hero" src="assets/header.jpg" width="1680" height="760" alt="おでかけ記録帳。一緒に行った場所を、写真と地図で振り返る。">
+    <p class="intro">初めて歩いた桜並木も、秋にもう一度訪れた日も。写真にひと言を添えて、ふたりや家族のおでかけを一冊にまとめられます。</p>
+    <p class="small">iPhone・iPad用　おでかけ記録帳 2.1の使い方</p>
+    <p class="note"><strong>以前のバージョンをお使いの方へ</strong><br>個人用のiCloud同期と「最近削除した項目」は2.1からの機能です。お使いの画面にこれらの項目がない場合は、元の端末のアプリや記録を消さずに、<a href="#contact">サポートへご相談ください</a>。</p>
+    <nav aria-label="目的別の案内">
+      <a href="#start">初めての方</a>
+      <a href="#transfer">機種変更・同期</a>
+      <a href="#trash">削除と復元</a>
+      <a href="#share">招待・共有</a>
+      <a href="#revisit">振り返り</a>
+      <a href="#premium">購入・復元</a>
+    </nav>
+
+    <section id="start">
+      <h2>最初の一ページを作る</h2>
+      <p>「写真を選ぶ」から、おでかけの日の写真を選びます。撮影日や撮影場所をもとにまとまった候補を確認し、場所やひと言を添えて保存します。写真がない日は「写真なしで記録」から始められます。</p>
+      <p>初めて保存すると、アルバムへの招待カードが表示されます。自分だけで使うときは「あとで」を選んでください。記録を増やすには、画面上部の「＋ 記録」をタップします。以前のバージョンでは、アルバムから「おでかけを記録する」を選びます。</p>
+    </section>
+
+    <section id="transfer">
+      <h2>機種変更や、もう一台の端末で使うとき</h2>
+      <p>ご自身の端末同士では「自分のiCloudと同期」を使います。初期設定はオフです。ほかの人と一冊を編集したいときは、<a href="#share">アルバムに招待</a>してください。</p>
+      <ol>
+        <li>元の端末でプロフィールアイコンをタップし、「iCloudとごみ箱」を開きます。</li>
+        <li>「自分のiCloudと同期」をオンにして、表示された内容を確認し、「同期をオンにする」を選びます。</li>
+        <li>「同期が完了しました」と表示されるまで待ちます。必要に応じて「今すぐ同期」を選びます。</li>
+        <li>もう一台の端末で同じApple Accountを使い、同じ設定をオンにして、写真と記録が揃ったことを確認します。</li>
+      </ol>
+      <p class="note"><strong>元の端末を手放す前に</strong><br>同期していない記録は端末バックアップの対象外です。新しい端末で記録を確認するまでは、元の端末のアプリや記録を消さないでください。同期中に記録を削除すると、ほかの同期端末にも反映されます。フォトブックの画像やPDFからは記録を復元できません。</p>
+      <h3>同期が終わらないとき</h3>
+      <p>通信状態、iCloudにサインインしているApple Account、iCloudの空き容量を確認してください。写真の枚数が多いと最初の同期に時間がかかります。同期をオフにしても、端末とiCloudに保存済みの内容は残ります。</p>
+    </section>
+
+    <section id="trash">
+      <h2>誤って削除した記録を戻す</h2>
+      <p>個人の記録やアルバムは、削除から<strong>30日間</strong>復元できます。プロフィールメニューの「iCloudとごみ箱」から「最近削除した項目」を開き、対象の「復元」をタップしてください。個人同期がオンのときは、ごみ箱と復元操作も同期されます。</p>
+      <p>個人のアルバムだけを削除したときは、中の記録が「未整理の記録」に残ります。アルバムを復元すると、今も未整理の記録が戻ります。</p>
+      <p>期限が過ぎた項目や完全に削除した項目は復元できません。共有中の記録を削除すると参加者全員のアルバムから削除され、ごみ箱には入りません。</p>
+    </section>
+
+    <section id="share">
+      <h2>一冊を一緒に編集する</h2>
+      <p>招待カードの「この一冊に招待」を選びます。あとから招待するときは、プロフィールメニューの「アルバムの共有」から一冊を選びます。共有範囲を確認し、リンクかQRコードを相手にだけ渡してください。参加には、それぞれのApple AccountでのiCloud利用と通信環境が必要です。</p>
+      <p>参加者は、選んだアルバムの表紙、メンバー情報、過去と今後の記録を閲覧・編集できます。アルバムのメンバー欄に名前を登録しただけでは招待は送られません。</p>
+      <h3>共有アルバムが見つからないとき</h3>
+      <p>以前と同じApple Accountで「アルバムの共有」を開き、「共有アルバムが見つからないとき」から「アルバムを探す」を選びます。ご自身が作成した一冊も、招待されて参加した一冊も、現在共有中であれば探せます。</p>
+      <h3>共有をやめるとき</h3>
+      <p>「共有を管理」から、作成者は「共有を終了」、参加者は「この共有から退出」を選びます。端末に残った記録は個人用になり、個人同期がオンの場合はご自身のiCloudにも保存されます。</p>
+    </section>
+
+    <section id="revisit">
+      <h2>場所や日付から振り返る</h2>
+      <p>「思い出マップ」で記録した場所を検索し、写真のピンをタップすると、その場所の記録が開きます。カレンダーでは日付から記録を開けます。</p>
+      <h3>訪れた街を地図から探す</h3>
+      <p>「思い出マップ」で「エリア」を選びます。国内の位置を登録した記録があるときは、日本地図が開きます。都道府県名をタップすると、その地域が拡大します。市区町村名を選ぶと、その街の記録を開けます。「全国に戻る」で日本全体を表示できます。</p>
+      <p>地名で探すときは「一覧」を開きます。海外の記録だけがある場合は世界地図から始まります。国内と海外の両方に記録があるときは「国・地域」で世界地図に切り替えられます。</p>
+      <h3>一年分をフォトブックにする</h3>
+      <p>「アルバム」の「フォトブック」で「年間」を選び、振り返りたい年を指定します。「画像・PDFを作る」で表紙の画像や一冊分のPDFをプレビューできます。書き出した画像やPDFからアプリ内のアルバムを復元することはできません。</p>
+    </section>
+
+    <section id="premium">
+      <h2>広告の非表示と購入の復元</h2>
+      <p>無料版ではアルバム一覧にバナー広告を表示します。プロフィールメニューの「プレミアム · 広告を非表示」から、一度の購入で広告を非表示にできます。購入価格はアプリ内に表示されます。</p>
+      <p>購入済みの方は、購入時と同じApple Accountで「購入を復元」を選んでください。この操作で復元するのは広告非表示の購入情報です。アルバムの移行は<a href="#transfer">機種変更・同期</a>をご覧ください。</p>
+    </section>
+
+    <section id="contact">
+      <h2>お問い合わせ</h2>
+      <p>お困りのときは、端末名、OS・アプリのバージョン、直前の操作、表示されたメッセージをお知らせください。パスワード、招待リンク、QRコード、個人を特定できる写真は送らないでください。</p>
+      <p><a href="mailto:support.ddkklab@gmail.com">support.ddkklab@gmail.com</a></p>
+    </section>
+  </main>
+  <footer>
+    <a href="privacy/">プライバシーポリシー</a>
+    <a href="https://ddkklab.github.io/contact/">DDKK Labへのお問い合わせ</a>
+  </footer>
+</body>
+</html>
