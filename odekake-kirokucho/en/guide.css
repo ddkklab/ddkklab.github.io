@@ -1,0 +1,18 @@
+body { line-height: 1.65 }
+main, header, footer { max-width: 52rem }
+h1, h2 { color: var(--pine); font-family: Georgia, serif; font-weight: 600 }
+h1 { font-size: clamp(1.85rem, 5vw, 2.7rem); margin: .25rem 0 .6rem }
+h2 { font-size: clamp(1.45rem, 3vw, 1.75rem); margin-top: 2.25rem }
+h3 { font-size: 1.05rem; margin: 1.3rem 0 .35rem }
+p, li, a { overflow-wrap: anywhere }
+ol, ul { padding-inline-start: 1.4rem }
+li { margin: .5rem 0; padding-inline-start: .25rem }
+li::marker { color: var(--pine); font-weight: 700 }
+header, footer, nav { display: flex; gap: .1rem 1.2rem; flex-wrap: wrap }
+nav { margin: 1.35rem 0; padding: .55rem 0; border-block: 1px solid var(--line) }
+header a, footer a, nav a, a[href^="mailto:"] { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600 }
+section { scroll-margin-top: 1.5rem }
+.note, .lead { background: #e7f0e9; border-radius: .85rem; padding: 1rem 1.25rem }
+.lead { padding: clamp(1.25rem, 4vw, 2.15rem); font-size: 1.14rem }
+.lead p { margin: 0 }
+.small { font-size: .93rem; color: var(--muted) }
